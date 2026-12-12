@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YKT Civils &amp; Plumbing Maintenance | Construction &amp; Plumbing in Mthatha</title>
+  <meta name="description" content="YKT Civils and Plumbing Maintenance in Norwood, Mthatha. Building construction, paving, plumbing maintenance, waterproofing and bathroom renovations. Request a quote on WhatsApp.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    body { background-color: #f8fafc; color: #0f172a; line-height: 1.6; }
+    a { text-decoration: none; }
+
+    .top-strip { background-color: #ea580c; color: #ffffff; text-align: center; padding: 8px 16px; font-size: 0.82rem; font-weight: 800; letter-spacing: 0.4px; }
+
+    header { background-color: #0b192c; color: #ffffff; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #1e3a5f; }
+    .logo { font-size: 1.15rem; font-weight: 900; letter-spacing: 0.5px; }
+    .logo span { color: #fb923c; }
+    .nav-btn { background-color: #22c55e; color: #ffffff; padding: 9px 15px; border-radius: 6px; font-size: 0.86rem; font-weight: 700; }
+
+    .hero { background: linear-gradient(135deg, #0b192c 0%, #132743 100%); color: #ffffff; padding: 80px 20px; text-align: center; }
+    .badge { display: inline-block; background-color: rgba(251,146,60,0.18); border: 1px solid #fb923c; color: #fed7aa; padding: 5px 14px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 16px; }
+    .hero h1 { font-size: 2.2rem; line-height: 1.18; font-weight: 900; max-width: 760px; margin: 0 auto 16px auto; }
+    .hero p { font-size: 1.05rem; color: #cbd5e1; max-width: 640px; margin: 0 auto 30px auto; }
+    .hero-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .cta-button { display: inline-block; background-color: #22c55e; color: #ffffff; padding: 15px 28px; border-radius: 8px; font-size: 1rem; font-weight: 700; box-shadow: 0 4px 14px rgba(34,197,94,0.35); }
+    .secondary-button { display: inline-block; background-color: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.35); color: #ffffff; padding: 15px 24px; border-radius: 8px; font-size: 1rem; font-weight: 700; }
+
+    .trust-strip { background-color: #132743; color: #e2e8f0; padding: 14px 20px; text-align: center; font-size: 0.88rem; font-weight: 700; letter-spacing: 0.3px; }
+    .trust-strip span { color: #fb923c; }
+
+    .container { max-width: 1020px; margin: 0 auto; padding: 50px 20px; }
+    .section-title { text-align: center; font-size: 1.7rem; font-weight: 800; margin-bottom: 8px; color: #0b192c; }
+    .section-subtitle { text-align: center; color: #64748b; margin-bottom: 34px; font-size: 0.96rem; }
+
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+    .gallery figure { background: #ffffff; border-radius: 12px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+    .gallery img { width: 100%; height: 210px; object-fit: cover; display: block; background-color: #1e293b; color: #ffffff; font-size: 0.85rem; text-align: center; }
+    .gallery figcaption { padding: 14px 16px; font-weight: 700; font-size: 0.94rem; color: #0b192c; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin-top: 40px; }
+    .card { background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; padding: 24px; display: flex; flex-direction: column; }
+    .card h3 { font-size: 1.15rem; margin-bottom: 8px; color: #0b192c; font-weight: 800; }
+    .card p { color: #475569; font-size: 0.94rem; margin-bottom: 16px; }
+    .card-link { margin-top: auto; color: #ea580c; font-weight: 800; font-size: 0.9rem; }
+
+    .checklist-box { background: #ffffff; padding: 28px 24px; border-radius: 12px; border: 1px solid #e2e8f0; margin-top: 26px; }
+    .checklist-box h3 { font-size: 1.22rem; margin-bottom: 18px; color: #0b192c; text-align: center; font-weight: 800; }
+    .pill-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .pill { background-color: #f8fafc; border: 1px solid #cbd5e1; padding: 11px 14px; border-radius: 8px; font-size: 0.92rem; font-weight: 600; color: #1e293b; }
+    .pill span { color: #ea580c; font-weight: 900; margin-right: 6px; }
+
+    .proof-box { background: #0b192c; color: #ffffff; border-radius: 14px; padding: 36px 24px; text-align: center; }
+    .proof-box h2 { font-size: 1.6rem; font-weight: 800; margin-bottom: 8px; }
+    .proof-box p { color: #cbd5e1; max-width: 620px; margin: 0 auto; }
+    .stats { display: flex; justify-content: center; gap: 40px; margin-top: 24px; flex-wrap: wrap; }
+    .stat strong { display: block; font-size: 2rem; color: #fb923c; font-weight: 900; }
+    .stat span { font-size: 0.9rem; color: #cbd5e1; }
+
+    .contact-card { background: linear-gradient(135deg, #0b192c 0%, #132743 100%); color: #ffffff; padding: 42px 24px; border-radius: 14px; text-align: center; margin-top: 26px; }
+    .contact-card h2 { font-size: 1.7rem; margin-bottom: 10px; font-weight: 800; }
+    .contact-card p { color: #cbd5e1; margin: 0 auto 24px auto; max-width: 580px; }
+    .contact-details { margin-top: 26px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.14); font-size: 0.94rem; color: #94a3b8; }
+    .contact-details a { color: #fb923c; font-weight: 700; }
+
+    footer { text-align: center; padding: 24px 20px; font-size: 0.85rem; color: #64748b; border-top: 1px solid #e2e8f0; background-color: #ffffff; }
+    footer span { font-weight: 800; color: #0b192c; }
+  </style>
+</head>
+<body>
+
+  <div class="top-strip">
+    4.9 &#9733; ON GOOGLE (31 REVIEWS) &bull; CONSTRUCTION &amp; PLUMBING MAINTENANCE &bull; MTHATHA
+  </div>
+
+  <header>
+    <div class="logo">YKT <span>CIVILS &amp; PLUMBING</span></div>
+    <a href="https://wa.me/27648560456?text=Hi%2C%20I%27d%20like%20a%20quote" class="nav-btn">Get a Quote</a>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="badge">Norwood, Mthatha &bull; Residential &amp; Commercial</div>
+    <h1>Building, Paving &amp; Plumbing Work Done Properly in Mthatha</h1>
+    <p>From new construction and house extensions to plumbing maintenance, waterproofing and bathroom renovations. Send us your plans or a description and we'll come back with a detailed quote.</p>
+    <div class="hero-buttons">
+      <a href="https://wa.me/27648560456?text=Hi%2C%20I%27d%20like%20a%20quote" class="cta-button">Request a Quote on WhatsApp</a>
+      <a href="tel:+27648560456" class="secondary-button">Call 064 856 0456</a>
+    </div>
+  </section>
+
+  <div class="trust-strip">
+    <span>BUILDING CONSTRUCTION</span> &bull; <span>PAVING &amp; CONCRETE</span> &bull; <span>PLUMBING MAINTENANCE</span> &bull; <span>WATERPROOFING</span>
+  </div>
+
+  <!-- PROJECT GALLERY -->
+  <section class="container">
+    <h2 class="section-title">Recent Work</h2>
+    <p class="section-subtitle">Real projects from our team across Mthatha</p>
+
+    <div class="gallery">
+      <figure>
+        <img src="images/paving.jpg" alt="Red and grey interlocking paving">
+        <figcaption>Interlocking paving</figcaption>
+      </figure>
+      <figure>
+        <img src="images/brickwork.jpg" alt="Brickwork construction with scaffolding">
+        <figcaption>Brick construction</figcaption>
+      </figure>
+      <figure>
+        <img src="images/foundations.jpg" alt="Foundation and wall construction on site">
+        <figcaption>Foundations &amp; walls</figcaption>
+      </figure>
+      <figure>
+        <img src="images/reinforcement.jpg" alt="Steel reinforcement and concrete preparation">
+        <figcaption>Reinforcement &amp; concrete</figcaption>
+      </figure>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Building &amp; Construction</h3>
+        <p>New buildings, house extensions, accessory buildings, foundations, and concrete work.</p>
+        <a href="https://wa.me/27648560456?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20building%20work" class="card-link">Request a quote &rarr;</a>
+      </div>
+      <div class="card">
+        <h3>Plumbing Maintenance</h3>
+        <p>Plumbing maintenance and repairs, plus drainage and storm water systems.</p>
+        <a href="https://wa.me/27648560456?text=Hi%2C%20I%27d%20like%20help%20with%20plumbing%20maintenance" class="card-link">Request a quote &rarr;</a>
+      </div>
+      <div class="card">
+        <h3>Renovations &amp; Waterproofing</h3>
+        <p>Kitchen and bathroom renovations, basement and wall waterproofing, and garden edging.</p>
+        <a href="https://wa.me/27648560456?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20renovation" class="card-link">Request a quote &rarr;</a>
+      </div>
+    </div>
+
+    <div class="checklist-box">
+      <h3>Our Services</h3>
+      <div class="pill-grid">
+        <div class="pill"><span>&#10003;</span> Building Construction</div>
+        <div class="pill"><span>&#10003;</span> Accessory Buildings</div>
+        <div class="pill"><span>&#10003;</span> Concrete Construction</div>
+        <div class="pill"><span>&#10003;</span> Foundations &amp; Excavation</div>
+        <div class="pill"><span>&#10003;</span> Plumbing Maintenance</div>
+        <div class="pill"><span>&#10003;</span> Drainage &amp; Storm Water</div>
+        <div class="pill"><span>&#10003;</span> Basement Waterproofing</div>
+        <div class="pill"><span>&#10003;</span> Bathroom &amp; Kitchen Renovations</div>
+        <div class="pill"><span>&#10003;</span> House Extensions</div>
+        <div class="pill"><span>&#10003;</span> Garden Edging</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF -->
+  <section class="container" style="padding-top: 0;">
+    <div class="proof-box">
+      <h2>Trusted by Mthatha Homeowners</h2>
+      <p>Clients highlight clean drainage and storm water work, and our attention to detail on home improvements.</p>
+      <div class="stats">
+        <div class="stat"><strong>4.9</strong><span>Google rating</span></div>
+        <div class="stat"><strong>31</strong><span>Google reviews</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="container" style="padding-top: 0;">
+    <div class="contact-card">
+      <h2>Ready to Start Your Project?</h2>
+      <p>Send us your plans, photos or a short description of the job on WhatsApp. We'll come back with a detailed, itemised quote.</p>
+      <a href="https://wa.me/27648560456?text=Hi%2C%20I%27d%20like%20a%20quote" class="cta-button">Message on WhatsApp</a>
+      <div class="contact-details">
+        <p><strong>Phone:</strong> <a href="tel:+27648560456">064 856 0456</a></p>
+        <p><strong>Hours:</strong> [CONFIRM HOURS]</p>
+        <p><strong>Address:</strong> 67 King Edward St, Norwood, Mthatha, 5099</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 YKT Civils &amp; Plumbing Maintenance. All Rights Reserved.</p>
+    <p style="margin-top: 6px;">Web Design &amp; Speed Optimization by <span>TWNTYATE</span></p>
+  </footer>
+
+</body>
+</html>
